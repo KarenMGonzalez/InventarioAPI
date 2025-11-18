@@ -1,10 +1,16 @@
-node_modules/
-dist/
-build/
+# Ignorar carpetas de compilación (.NET y Electron)
+bin/
+obj/
 out/
-.electron/
-.env
-*.log
-.vscode/
-.DS_Store
-Thumbs.db
+dist/
+Desktop/
+release/
+Publish/
+win-unpacked/
+
+# Ignorar ejecutables y binarios grandes
+*.exe
+*.dll
+*.r2r.dll
+*.asar
+
