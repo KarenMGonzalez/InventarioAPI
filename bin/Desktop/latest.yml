@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: InventarioAPI-Setup-1.0.0.exe
+    sha512: qcdSAwKOIgCtN8LbuS0F+WQrmsWY/Jqqqs1wfPdCzBUR5zPAfBeN/bmZQUadqG0GaLj86I7w8Lv35vFq8a7T3g==
+    size: 149656608
+path: InventarioAPI-Setup-1.0.0.exe
+sha512: qcdSAwKOIgCtN8LbuS0F+WQrmsWY/Jqqqs1wfPdCzBUR5zPAfBeN/bmZQUadqG0GaLj86I7w8Lv35vFq8a7T3g==
+releaseDate: '2025-11-17T21:30:37.352Z'

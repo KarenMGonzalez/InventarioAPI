@@ -1,0 +1,23 @@
+### Ver todos los productos
+GET http://localhost:5131/productos
+
+### Agregar un nuevo producto
+POST http://localhost:5131/productos
+Content-Type: application/json
+
+{
+  "nombre": "Lechuga",
+  "categoria": "Verdura",
+  "precio": 700.00,
+  "stock": 15
+}
+
+### Calcular total y vuelto
+POST http://localhost:5131/calcular-total
+Content-Type: application/json
+
+{
+  "ids": [1, 2],
+  "pagoCliente": 2000
+}
+

@@ -1,0 +1,6 @@
+C:\Users\usuario\InventarioAPI\obj\desktop\win\bin\appsettings.Development.json
+C:\Users\usuario\InventarioAPI\obj\desktop\win\bin\appsettings.json
+C:\Users\usuario\InventarioAPI\obj\desktop\win\bin\electron.manifest.json
+C:\Users\usuario\InventarioAPI\obj\desktop\win\bin\InventarioAPI.pdb
+C:\Users\usuario\InventarioAPI\obj\desktop\win\bin\aspnetcorev2_inprocess.dll
+C:\Users\usuario\InventarioAPI\obj\desktop\win\bin\InventarioAPI.exe
